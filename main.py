@@ -129,11 +129,8 @@ async def ask(
 
         return Response(
             content=tts_response.content,
-            media_type="audio/wav",
-            headers={
-                "X-Transcript": transcript[:500],
-                "X-Answer": answer[:1000]
-            }
+            media_type="audio/wav"
+            
         )
 
     except requests.RequestException:
